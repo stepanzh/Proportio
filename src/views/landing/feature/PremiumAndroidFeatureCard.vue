@@ -17,11 +17,10 @@ const rustoreHref = useSocialStore().rustoreApp
 
 const features = [
     { label: 'Всё, что в бесплатной версии', isPremium: false },
-    { label: 'Пересчёт на число порций', isPremium: true },
     { label: 'Пересчёт на общий вес или объём', isPremium: true },
     { label: 'Пересчёт на кулинарную форму для тортов и выпечки', isPremium: true },
-    { label: 'Рецепт из скриншота', isPremium: true },
-    { label: 'Подсветка экрана на время готовки', isPremium: true },
+    { label: 'Ввод рецепта из скриншота', isPremium: true },
+    { label: 'Режим готовки', isPremium: true },
 ]
 
 const handleClick = createGotoRustoreViaClick(rustoreHref, 'landing_price_card_premium')

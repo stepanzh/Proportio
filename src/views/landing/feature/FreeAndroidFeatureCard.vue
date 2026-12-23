@@ -16,7 +16,7 @@ import { createGotoRustoreViaClick } from '@/lib/metrika.js';
 const rustoreHref = useSocialStore().rustoreApp
 
 const features = [
-    { label: 'Пересчёт на ингредиент', isPremium: false },
+    { label: 'Пересчёт на число порций и ингредиент', isPremium: false },
     { label: 'Хранение рецепта', isPremium: false },
     { label: 'Поделиться рецептом', isPremium: false },
     { label: 'Светлая и тёмная тема', isPremium: false },
